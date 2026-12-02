@@ -1,0 +1,4 @@
+# Cloudflare Pages configuration for direct uploads (`bun run deploy`).
+# The primary deployment path is the Pages Git integration; see README.md.
+name = "my-placeholder-company"
+pages_build_output_dir = "./dist"
