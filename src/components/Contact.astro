@@ -21,7 +21,7 @@ import { productLink } from '../lib/links';
       <div>
         <ul class="space-y-4">
           <li>
-            <span class="text-terra-700 block text-xs font-bold tracking-widest uppercase">
+            <span class="text-pine-700 block text-xs font-bold tracking-[0.18em] uppercase">
               {strings.contact.emailLabel}
             </span>
             <a
@@ -34,7 +34,7 @@ import { productLink } from '../lib/links';
 
           {site.contact.phone && (
             <li>
-              <span class="text-terra-700 block text-xs font-bold tracking-widest uppercase">
+              <span class="text-pine-700 block text-xs font-bold tracking-[0.18em] uppercase">
                 {strings.contact.phoneLabel}
               </span>
               <a
@@ -47,28 +47,28 @@ import { productLink } from '../lib/links';
           )}
 
           <li>
-            <span class="text-terra-700 block text-xs font-bold tracking-widest uppercase">
+            <span class="text-pine-700 block text-xs font-bold tracking-[0.18em] uppercase">
               {strings.contact.cityLabel}
             </span>
             <p class="text-ink-soft font-semibold">{site.contact.city}</p>
           </li>
 
           <li>
-            <span class="text-terra-700 block text-xs font-bold tracking-widest uppercase">
+            <span class="text-pine-700 block text-xs font-bold tracking-[0.18em] uppercase">
               {strings.contact.socialLabel}
             </span>
             <div class="text-ink-soft flex gap-4 font-semibold">
-              <a class="hover:text-ink" href={site.social.instagram} aria-label="Instagram">
+              <a class="hover:text-pine-700" href={site.social.instagram} aria-label="Instagram">
                 Instagram
               </a>
-              <a class="hover:text-ink" href={site.social.facebook} aria-label="Facebook">
+              <a class="hover:text-pine-700" href={site.social.facebook} aria-label="Facebook">
                 Facebook
               </a>
             </div>
           </li>
         </ul>
 
-        <div class="border-cream-200 mt-6 border-t pt-6">
+        <div class="mt-6 border-t border-mist-200 pt-6">
           <p class="text-ink-soft text-sm leading-relaxed">{strings.contact.eventNote}</p>
           <a
             href={productLink('/events#event-inquiry')}

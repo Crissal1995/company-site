@@ -1,54 +1,59 @@
 @import 'tailwindcss';
 
 /* ---------------------------------------------------------------------------
- * Design tokens — copied from the product site so both feel like one brand.
+ * Design tokens — company site.
+ * Editorial and clean: white paper, pine green, one sunny accent, serif headings.
  * Tailwind v4 uses CSS-first configuration via `@theme` (there is no JS config).
  * ------------------------------------------------------------------------- */
 @theme {
-  /* Cream — page background and soft surfaces */
-  --color-cream-50: #fcf8f1;
-  --color-cream-100: #f7efe2;
-  --color-cream-200: #f0e2cd;
-  --color-cream-300: #e6d0b0;
+  /* Paper — white surfaces with the faintest cool tint */
+  --color-paper-50: #ffffff;
+  --color-paper-100: #f9fbfa;
 
-  /* Terracotta — primary brand color */
-  --color-terra-50: #fdf0ea;
-  --color-terra-100: #fadfd2;
-  --color-terra-200: #f4bfa6;
-  --color-terra-300: #ea9b77;
-  --color-terra-400: #df7a50;
-  --color-terra-500: #d2653b;
-  --color-terra-600: #bc5230;
-  --color-terra-700: #9c422a;
-  --color-terra-800: #7c3725;
-  --color-terra-900: #662f22;
+  /* Mist — hairlines, borders, subtle bands */
+  --color-mist-100: #f1f4f3;
+  --color-mist-200: #e4e9e7;
+  --color-mist-300: #cfd8d5;
+
+  /* Pine — primary brand color */
+  --color-pine-50: #f1f7f6;
+  --color-pine-100: #dcebe9;
+  --color-pine-200: #b9d6d2;
+  --color-pine-300: #8bb9b3;
+  --color-pine-400: #5b9790;
+  --color-pine-500: #3d7a73;
+  --color-pine-600: #2e625c;
+  --color-pine-700: #264f4b;
+  --color-pine-800: #213f3c;
+  --color-pine-900: #1c3432;
+
+  /* Sun — the one warm accent (decorative or as a button background, never as text) */
+  --color-sun-100: #fdf1cf;
+  --color-sun-200: #fbe3a5;
+  --color-sun-300: #f8d070;
+  --color-sun-400: #f4bf4a;
+  --color-sun-500: #e3a72a;
+
+  /* Coral — tiny highlights only (badges, underlines) */
+  --color-coral-100: #ffe6df;
+  --color-coral-400: #fa8b73;
+  --color-coral-500: #f2705a;
 
   /* Ink — text */
-  --color-ink: #332a25;
-  --color-ink-soft: #6b5d53;
+  --color-ink: #17211f;
+  --color-ink-soft: #4f5d5a;
 
-  /* Accents */
-  --color-sage-400: #92aa85;
-  --color-sage-500: #7c9a6d;
-  --color-sage-600: #64805a;
-  --color-sky-300: #a7c7df;
-  --color-sky-400: #6fa3c4;
-  --color-sky-500: #4d87ac;
-  --color-ochre-300: #f2d493;
-  --color-ochre-400: #e9c46a;
-  --color-ochre-500: #d9a83f;
+  /* Typography (install: @fontsource-variable/fraunces, @fontsource-variable/dm-sans) */
+  --font-display: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  --font-sans: 'DM Sans Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
 
-  /* Typography */
-  --font-display: 'Caveat', 'Comic Sans MS', cursive;
-  --font-sans: 'Nunito', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  /* Shape — crisper than the product site */
+  --radius-tile: 0.5rem;
+  --radius-blob: 1rem;
 
-  /* Shape */
-  --radius-tile: 1rem;
-  --radius-blob: 2rem;
-
-  /* Elevation */
-  --shadow-soft: 0 8px 30px rgb(51 42 37 / 0.08);
-  --shadow-card: 0 4px 16px rgb(51 42 37 / 0.1);
+  /* Elevation — barely there; borders do most of the work */
+  --shadow-soft: 0 12px 32px rgb(23 33 31 / 0.08);
+  --shadow-card: 0 1px 2px rgb(23 33 31 / 0.05);
 }
 
 @layer base {
@@ -57,11 +62,11 @@
   }
 
   body {
-    @apply bg-cream-50 text-ink font-sans antialiased;
+    @apply bg-paper-50 text-ink font-sans antialiased;
   }
 
   ::selection {
-    @apply bg-terra-200 text-ink;
+    @apply bg-sun-200 text-ink;
   }
 
   /* Keep anchored sections clear of the sticky header (two rows on mobile). */
@@ -70,8 +75,8 @@
   }
 
   :focus-visible {
-    outline: 2px solid var(--color-terra-500);
-    outline-offset: 2px;
+    outline: 2px solid var(--color-pine-600);
+    outline-offset: 3px;
     border-radius: 2px;
   }
 
@@ -97,30 +102,70 @@
   }
 
   .btn-primary {
-    @apply bg-terra-600 text-cream-50 hover:bg-terra-700 inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-bold transition-colors;
+    @apply bg-pine-600 hover:bg-pine-700 inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 font-semibold text-white transition-colors;
   }
 
   .btn-secondary {
-    @apply border-terra-600 text-terra-700 hover:bg-terra-50 inline-flex items-center justify-center gap-2 rounded-full border-2 px-6 py-3 font-bold transition-colors;
+    @apply border-pine-600 text-pine-700 hover:bg-pine-50 inline-flex items-center justify-center gap-2 rounded-lg border bg-white px-5 py-3 font-semibold transition-colors;
   }
 
+  /* Sunny call-to-action; ink text keeps contrast high. */
+  .btn-accent {
+    @apply bg-sun-400 text-ink hover:bg-sun-300 inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 font-semibold transition-colors;
+  }
+
+  /* White card with a hairline border; lifts when it is a link. */
   .card {
-    @apply rounded-tile shadow-card bg-white;
+    @apply rounded-tile shadow-card border border-mist-200 bg-white;
+  }
+
+  a.card,
+  .card-link {
+    @apply hover:border-pine-300 hover:shadow-soft transition-all hover:-translate-y-0.5;
   }
 
   .section {
-    @apply py-10 sm:py-14;
+    @apply py-14 sm:py-20;
+  }
+
+  /* Cool tinted band to separate sections on a mostly white page. */
+  .section-alt {
+    @apply bg-paper-100 border-y border-mist-200;
   }
 
   .section-title {
-    @apply font-display text-ink text-4xl font-bold sm:text-5xl;
+    @apply font-display text-ink text-3xl font-semibold tracking-tight sm:text-4xl;
   }
 
+  /* Small uppercase label with a short sun-yellow rule before it. */
   .section-eyebrow {
-    @apply text-terra-700 text-sm font-bold tracking-widest uppercase;
+    @apply text-pine-700 inline-flex items-center gap-3 text-xs font-bold tracking-[0.18em] uppercase;
+  }
+
+  .section-eyebrow::before {
+    content: '';
+    @apply bg-sun-400 inline-block h-0.5 w-8;
+  }
+
+  /* Optional hero background: a faint tile grid that fades out downward. */
+  .bg-tile-grid {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .bg-tile-grid::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      linear-gradient(to right, var(--color-mist-200) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--color-mist-200) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: linear-gradient(to bottom, black 30%, transparent 95%);
   }
 
   .skip-link {
-    @apply focus:bg-terra-600 focus:text-cream-50 sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:px-4 focus:py-2;
+    @apply focus:bg-pine-600 sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:px-4 focus:py-2 focus:text-white;
   }
 }
