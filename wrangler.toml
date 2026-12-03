@@ -3,6 +3,7 @@
 
 name = "company-site"
 compatibility_date = "2025-12-03"
+preview_urls = true
 
 [assets]
 directory = "./dist"
