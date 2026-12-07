@@ -33,10 +33,10 @@ const initials = (name: string) =>
         </div>
       </div>
 
-      <div class="rounded-blob shadow-soft overflow-hidden">
+      <div class="rounded-blob shadow-soft overflow-hidden border border-mist-200">
         <Image
           src={aboutImage}
-          alt="A framed grid of hand-painted tiles in warm cream, terracotta, sage and sky blue"
+          alt="A framed grid of hand-painted tiles in warm, earthy colours"
           widths={[640, 960, 1600]}
           sizes="(min-width: 1024px) 50vw, 100vw"
           loading="lazy"
@@ -46,14 +46,16 @@ const initials = (name: string) =>
     </div>
 
     <div class="mt-12">
-      <h3 class="font-display text-3xl font-bold sm:text-4xl">{strings.about.valuesTitle}</h3>
+      <h3 class="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+        {strings.about.valuesTitle}
+      </h3>
       <ul class="mt-6 grid gap-4 sm:grid-cols-3">
         {values.map((value) => (
           <li class="card p-5">
-            <span class="bg-terra-100 text-terra-700 flex h-11 w-11 items-center justify-center rounded-full">
+            <span class="bg-pine-50 text-pine-700 flex h-11 w-11 items-center justify-center rounded-full">
               <ValueIcon name={value.data.icon} class="h-6 w-6" />
             </span>
-            <h4 class="mt-4 text-lg font-bold">{value.data.title}</h4>
+            <h4 class="font-display mt-4 text-lg font-semibold">{value.data.title}</h4>
             <p class="text-ink-soft mt-1 text-sm leading-relaxed">{value.data.description}</p>
           </li>
         ))}
@@ -61,7 +63,9 @@ const initials = (name: string) =>
     </div>
 
     <div class="mt-12">
-      <h3 class="font-display text-3xl font-bold sm:text-4xl">{strings.about.teamTitle}</h3>
+      <h3 class="font-display text-3xl font-semibold tracking-tight sm:text-4xl">
+        {strings.about.teamTitle}
+      </h3>
       <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {team.map((member) => (
           <li class="card p-5">
@@ -77,15 +81,15 @@ const initials = (name: string) =>
                 />
               ) : (
                 <span
-                  class="bg-terra-100 text-terra-700 flex h-16 w-16 shrink-0 items-center justify-center rounded-full text-lg font-bold"
+                  class="bg-pine-50 text-pine-700 flex h-16 w-16 shrink-0 items-center justify-center rounded-full text-lg font-semibold"
                   aria-hidden="true"
                 >
                   {initials(member.data.name)}
                 </span>
               )}
               <div>
-                <h4 class="font-bold">{member.data.name}</h4>
-                <p class="text-terra-700 text-sm font-semibold">{member.data.role}</p>
+                <h4 class="font-semibold">{member.data.name}</h4>
+                <p class="text-pine-700 text-sm font-semibold">{member.data.role}</p>
               </div>
             </div>
             <p class="text-ink-soft mt-3 text-sm leading-relaxed">{member.data.bio}</p>

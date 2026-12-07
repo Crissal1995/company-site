@@ -24,9 +24,11 @@ This site does **not** sell anything, has no checkout, no inquiry form, and show
 - oxlint + oxfmt (same tools as the product repo)
 - Hosted on **Cloudflare Pages** (separate Pages project from the product)
 
-The visual identity (colours, radius, shadows, Caveat/Nunito fonts, logo, footer
-structure and gallery/product illustrations) was **copied** from the product repo
-so both sites feel like one brand. No code is imported across repositories.
+The visual identity (paper/pine/sun palette, crisp radii, restrained shadows,
+Fraunces + DM Sans typography, logo, footer structure and gallery/product
+illustrations) is its own editorial theme. The shared tokens (colours, type,
+shape, elevation) all live in `src/styles/global.css`; no code is imported
+across repositories.
 
 ---
 

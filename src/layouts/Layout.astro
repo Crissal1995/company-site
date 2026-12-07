@@ -1,8 +1,6 @@
 ---
-import '@fontsource/caveat/latin-700.css';
-import '@fontsource/nunito/latin-400.css';
-import '@fontsource/nunito/latin-600.css';
-import '@fontsource/nunito/latin-700.css';
+import '@fontsource-variable/fraunces/standard.css';
+import '@fontsource-variable/dm-sans/standard.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -37,7 +35,7 @@ const plausibleEnabled =
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#bc5230" />
+    <meta name="theme-color" content="#2e625c" />
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'} />
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -63,7 +61,7 @@ const plausibleEnabled =
       <script defer data-domain={plausibleDomain} src={site.analytics.plausible.src} />
     )}
   </head>
-  <body class="bg-cream-50 text-ink flex min-h-screen flex-col">
+  <body class="bg-paper-50 text-ink flex min-h-screen flex-col">
     <a href="#main" class="skip-link">
       {strings.skipToContent}
     </a>

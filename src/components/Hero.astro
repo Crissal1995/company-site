@@ -11,22 +11,25 @@ const products = (await getCollection('products'))
   .slice(0, 4);
 ---
 
-<section id="top" class="pt-8 pb-4 sm:pt-12 lg:pb-12">
-  <div class="container-page grid gap-8 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-12">
+<section id="top" class="bg-tile-grid pt-10 pb-6 sm:pt-14 lg:pb-16">
+  <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-14">
     <div class="min-w-0">
       <p class="section-eyebrow">{strings.hero.eyebrow}</p>
-      <h1 class="font-display text-terra-600 mt-2 text-[2.6rem] leading-[0.95] font-bold text-balance sm:text-6xl lg:text-7xl">
+      <h1 class="font-display text-pine-700 mt-3 text-[2.75rem] leading-[0.95] font-semibold tracking-tight text-balance sm:text-6xl lg:text-7xl">
         {site.tagline}
       </h1>
-      <p class="text-ink-soft mt-4 max-w-xl text-base leading-relaxed sm:mt-5 sm:text-lg">
+      <p class="text-ink-soft mt-5 max-w-xl text-base leading-relaxed sm:text-lg">
         {strings.hero.mission}
       </p>
-      <div class="mt-6 flex flex-wrap items-center gap-3">
+      <div class="mt-7 flex flex-wrap items-center gap-3">
         <a href={productLink()} class="btn-primary">
           {strings.hero.cta}
         </a>
+        <a href="#how-it-works" class="btn-secondary">
+          {strings.nav.howItWorks}
+        </a>
       </div>
-      <p class="text-ink-soft mt-3 text-sm">{strings.hero.productsNote}</p>
+      <p class="text-ink-soft mt-4 text-sm">{strings.hero.productsNote}</p>
     </div>
 
     <div class="min-w-0">
