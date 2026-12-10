@@ -43,9 +43,10 @@
   --color-ink: #17211f;
   --color-ink-soft: #4f5d5a;
 
-  /* Typography (install: @fontsource-variable/fraunces, @fontsource-variable/dm-sans) */
+  /* Typography (install: @fontsource-variable/fraunces, @fontsource-variable/dm-sans, @fontsource/limelight) */
   --font-display: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
   --font-sans: 'DM Sans Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-brand: 'Limelight', 'Fraunces Variable', Georgia, serif;
 
   /* Shape — crisper than the product site */
   --radius-tile: 0.5rem;

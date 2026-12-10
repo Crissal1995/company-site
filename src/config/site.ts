@@ -13,8 +13,8 @@ const description =
   'A small creative studio that turns shared painting sessions into framed keepsakes. Discover our group painting experiences and at-home kits.';
 
 export const site = {
-  name: 'My Placeholder Company',
-  shortName: 'My Placeholder Co.',
+  name: '4 Spikki',
+  shortName: '4 Spikki',
   tagline: 'Paint together, keep the memory',
 
   description,
@@ -58,7 +58,7 @@ export const site = {
   },
 
   seo: {
-    defaultTitle: 'My Placeholder Company — group painting experiences & kits',
+    defaultTitle: '4 Spikki — group painting experiences & kits',
     ogImage: '/og.png',
   },
 } as const;
