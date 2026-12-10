@@ -1,4 +1,6 @@
 ---
+import { site } from '../config/site';
+
 interface Props {
   class?: string;
 }
@@ -6,28 +8,6 @@ interface Props {
 const { class: className } = Astro.props;
 ---
 
-<svg
-  class={className}
-  width="40"
-  height="40"
-  viewBox="0 0 40 40"
-  fill="none"
-  xmlns="http://www.w3.org/2000/svg"
-  aria-hidden="true"
-  focusable="false"
->
-  <rect
-    x="2.5"
-    y="2.5"
-    width="35"
-    height="35"
-    rx="9"
-    fill="var(--color-paper-50)"
-    stroke="var(--color-ink)"
-    stroke-width="3"
-  ></rect>
-  <rect x="8" y="8" width="10.5" height="10.5" rx="3" fill="var(--color-pine-500)"></rect>
-  <rect x="21.5" y="8" width="10.5" height="10.5" rx="3" fill="var(--color-sun-400)"></rect>
-  <rect x="8" y="21.5" width="10.5" height="10.5" rx="3" fill="var(--color-coral-500)"></rect>
-  <rect x="21.5" y="21.5" width="10.5" height="10.5" rx="3" fill="var(--color-pine-300)"></rect>
-</svg>
+<span class:list={['font-brand text-ink leading-none whitespace-nowrap', className]}>
+  {site.name}
+</span>

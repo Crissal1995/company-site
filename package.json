@@ -1,5 +1,5 @@
 {
-  "name": "my-placeholder-company-site",
+  "name": "4-spikki-site",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -15,12 +15,13 @@
     "format:check": "bun node_modules/oxfmt/bin/oxfmt --check --threads=1",
     "test": "vitest run",
     "test:watch": "vitest",
-    "deploy": "wrangler pages deploy dist --project-name=my-placeholder-company"
+    "deploy": "wrangler pages deploy dist --project-name=4-spikki"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/dm-sans": "^5.3.0",
     "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource/limelight": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
     "sharp": "^0.35.6",

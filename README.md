@@ -1,6 +1,6 @@
-# My Placeholder Company — company website
+# 4 Spikki — company website
 
-The public company website for **My Placeholder Company**. It presents who we are,
+The public company website for **4 Spikki**. It presents who we are,
 shows our products up front, and sends visitors to our separate product site for
 events, kits, inquiries and checkout.
 
@@ -25,8 +25,8 @@ This site does **not** sell anything, has no checkout, no inquiry form, and show
 - Hosted on **Cloudflare Pages** (separate Pages project from the product)
 
 The visual identity (paper/pine/sun palette, crisp radii, restrained shadows,
-Fraunces + DM Sans typography, logo, footer structure and gallery/product
-illustrations) is its own editorial theme. The shared tokens (colours, type,
+Fraunces + DM Sans typography, a Limelight text logo, footer structure and
+gallery/product illustrations) is its own editorial theme. The shared tokens (colours, type,
 shape, elevation) all live in `src/styles/global.css`; no code is imported
 across repositories.
 
@@ -243,7 +243,7 @@ Pages” surprises.
 ```bash
 bun run build
 bun run deploy
-# equivalent to: wrangler pages deploy dist --project-name=my-placeholder-company
+# equivalent to: wrangler pages deploy dist --project-name=4-spikki
 ```
 
 The Git integration above remains the primary deployment path.
